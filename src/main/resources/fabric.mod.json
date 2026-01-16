@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "pocketlife",
+  "version": "${version}",
+  "name": "Pocket Life",
+  "description": "Premium Vanilla+ lifestyle expansion with a beautiful custom UI. Manage mining, agriculture, combat, science, and logistics from an immersive dashboard.",
+  "authors": ["PocketLife Team"],
+  "contact": {
+    "homepage": "https://github.com/pocketlife/pocketlife",
+    "sources": "https://github.com/pocketlife/pocketlife"
+  },
+  "license": "MIT",
+  "icon": "assets/pocketlife/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.pocketlife.PocketLife"
+    ]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
